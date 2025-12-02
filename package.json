@@ -1,5 +1,9 @@
 {
+  "name": "@iflow-mcp/playwright-mcp-server",
   "type": "module",
+  "bin": {
+    "playwright-mcp-server": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
